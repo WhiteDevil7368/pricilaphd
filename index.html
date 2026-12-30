@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Priscilla PhD | TB Host-Gene &amp; Microbiological Intelligence Platform</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-badge">PhD Research Platform</div>
+      <h1>Priscilla PhD<br/>TB Transcriptomics Hub</h1>
+      <p>Host Gene Expression &amp; Microbiological Integration</p>
+    </div>
+    <nav class="nav-list" id="navList"></nav>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle Menu">&#9776;</button>
+        <h2 class="page-title" id="pageTitle">Dashboard</h2>
+      </div>
+      <div class="topbar-actions">
+        <button class="pill-btn" id="themeToggle" type="button">Dark Mode</button>
+        <button class="pill-btn primary" type="button" onclick="window.print()">Print View</button>
+      </div>
+    </header>
+
+    <main class="content" id="mainContent">
+      <!-- Dynamic views rendered cleanly by app.js -->
+    </main>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="sops_data.js"></script>
+<script src="ref_links_data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
